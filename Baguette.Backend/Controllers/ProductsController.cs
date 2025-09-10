@@ -1,0 +1,22 @@
+﻿using Baguette.Application.Commands.Products;
+using Baguette.Application.DTOs;
+using MediatR;
+using Microsoft.AspNetCore.Mvc;
+
+namespace Baguette.Backend.Controllers;
+
+[ApiController]
+[Route("api/[controller]")]
+public class ProductsController : ControllerBase
+{
+    private readonly IMediator _mediator;
+
+    public ProductsController(IMediator mediator) => _mediator = mediator;
+
+    [HttpPost]
+    public async Task<ActionResult<ProductDto>> Create([FromBody] CreateProductCommand command)
+    {
+        var result = await _mediator.Send(command);
+        return Ok(result);
+    }
+}

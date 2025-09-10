@@ -1,0 +1,213 @@
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/appsettings.Development.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/appsettings.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Backend.staticwebassets.endpoints.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Backend.exe
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Backend.deps.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Backend.runtimeconfig.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Backend.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Backend.pdb
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.OpenApi.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Application.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Domain.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Shared.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Application.pdb
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Domain.pdb
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Shared.pdb
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.csproj.AssemblyReference.cache
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/rpswa.dswa.cache.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.GeneratedMSBuildEditorConfig.editorconfig
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.AssemblyInfoInputs.cache
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.AssemblyInfo.cs
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.csproj.CoreCompileInputs.cache
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.MvcApplicationPartsAssemblyInfo.cs
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.MvcApplicationPartsAssemblyInfo.cache
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/rjimswa.dswa.cache.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/scopedcss/bundle/Baguette.Backend.styles.css
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets.build.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets.build.json.cache
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets.development.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets.upToDateCheck.txt
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.B342DDD4.Up2Date
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/refint/Baguette.Backend.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.pdb
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.genruntimeconfig.cache
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/ref/Baguette.Backend.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/AutoMapper.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/DnsClient.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/FluentValidation.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/MediatR.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/MediatR.Contracts.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Binder.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Primitives.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.IdentityModel.Abstractions.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.IdentityModel.Logging.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.IdentityModel.Tokens.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/MongoDB.Bson.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/MongoDB.Driver.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/SharpCompress.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Snappier.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/ZstdSharp.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Infrastructure.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Infrastructure.pdb
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/System.IdentityModel.Tokens.Jwt.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Caching.Abstractions.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Caching.Memory.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Options.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Swashbuckle.AspNetCore.Annotations.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/appsettings.Development.json
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/appsettings.json
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Backend.staticwebassets.endpoints.json
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Backend
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Backend.deps.json
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Backend.runtimeconfig.json
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Backend.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Backend.pdb
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/AutoMapper.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/DnsClient.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/FluentValidation.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/MediatR.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/MediatR.Contracts.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Caching.Abstractions.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Caching.Memory.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Binder.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Options.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.Extensions.Primitives.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.IdentityModel.Abstractions.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.IdentityModel.Logging.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.IdentityModel.Tokens.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/MongoDB.Bson.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/MongoDB.Driver.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/SharpCompress.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Snappier.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Swashbuckle.AspNetCore.Annotations.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/System.IdentityModel.Tokens.Jwt.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/ZstdSharp.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Application.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Domain.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Infrastructure.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Shared.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Application.pdb
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Infrastructure.pdb
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Domain.pdb
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/bin/Debug/net9.0/Baguette.Shared.pdb
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.csproj.AssemblyReference.cache
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.GeneratedMSBuildEditorConfig.editorconfig
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.AssemblyInfoInputs.cache
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.AssemblyInfo.cs
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.csproj.CoreCompileInputs.cache
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.MvcApplicationPartsAssemblyInfo.cs
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.MvcApplicationPartsAssemblyInfo.cache
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/scopedcss/bundle/Baguette.Backend.styles.css
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets.build.json
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets.development.json
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets/msbuild.Baguette.Backend.Microsoft.AspNetCore.StaticWebAssets.props
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets/msbuild.Baguette.Backend.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets/msbuild.build.Baguette.Backend.props
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.Baguette.Backend.props
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.Baguette.Backend.props
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/staticwebassets.pack.json
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.B342DDD4.Up2Date
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/refint/Baguette.Backend.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.pdb
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/Baguette.Backend.genruntimeconfig.cache
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Backend/obj/Debug/net9.0/ref/Baguette.Backend.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\Baguette.Backend.csproj.AssemblyReference.cache
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\Baguette.Backend.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\Baguette.Backend.AssemblyInfoInputs.cache
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\Baguette.Backend.AssemblyInfo.cs
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\Baguette.Backend.csproj.CoreCompileInputs.cache
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\Baguette.Backend.MvcApplicationPartsAssemblyInfo.cs
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\Baguette.Backend.MvcApplicationPartsAssemblyInfo.cache
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\Baguette.Backend.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\refint\Baguette.Backend.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\Baguette.Backend.pdb
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\appsettings.Development.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\appsettings.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Backend.staticwebassets.endpoints.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Backend.exe
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Backend.deps.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Backend.runtimeconfig.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Backend.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Backend.pdb
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\AutoMapper.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\DnsClient.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\FluentValidation.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\MediatR.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\MediatR.Contracts.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Microsoft.OpenApi.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\MongoDB.Bson.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\MongoDB.Driver.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\SharpCompress.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Snappier.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.Annotations.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\ZstdSharp.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Application.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Domain.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Infrastructure.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Shared.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Application.pdb
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Infrastructure.pdb
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Domain.pdb
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\bin\Debug\net9.0\Baguette.Shared.pdb
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\scopedcss\bundle\Baguette.Backend.styles.css
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\staticwebassets.build.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\staticwebassets.development.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\Baguette.B342DDD4.Up2Date
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\Baguette.Backend.genruntimeconfig.cache
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Backend\obj\Debug\net9.0\ref\Baguette.Backend.dll

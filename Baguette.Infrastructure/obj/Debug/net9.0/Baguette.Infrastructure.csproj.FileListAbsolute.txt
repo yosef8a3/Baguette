@@ -1,0 +1,57 @@
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Infrastructure.deps.json
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Infrastructure.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Infrastructure.pdb
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Application.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Domain.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Shared.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Application.pdb
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Domain.pdb
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Shared.pdb
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.csproj.AssemblyReference.cache
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.AssemblyInfoInputs.cache
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.AssemblyInfo.cs
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.csproj.CoreCompileInputs.cache
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.3413AD2D.Up2Date
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/refint/Baguette.Infrastructure.dll
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.pdb
+E:/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/ref/Baguette.Infrastructure.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Infrastructure.deps.json
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Infrastructure.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Infrastructure.pdb
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Application.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Domain.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Shared.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Application.pdb
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Domain.pdb
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/bin/Debug/net9.0/Baguette.Shared.pdb
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.csproj.AssemblyReference.cache
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.AssemblyInfoInputs.cache
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.AssemblyInfo.cs
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.csproj.CoreCompileInputs.cache
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.3413AD2D.Up2Date
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/refint/Baguette.Infrastructure.dll
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/Baguette.Infrastructure.pdb
+/home/yosef/Desktop/Project 1/Project/Baguette.Backend/Baguette.Backend/Baguette.Infrastructure/obj/Debug/net9.0/ref/Baguette.Infrastructure.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\bin\Debug\net9.0\Baguette.Infrastructure.deps.json
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\bin\Debug\net9.0\Baguette.Infrastructure.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\bin\Debug\net9.0\Baguette.Infrastructure.pdb
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\bin\Debug\net9.0\Baguette.Application.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\bin\Debug\net9.0\Baguette.Domain.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\bin\Debug\net9.0\Baguette.Shared.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\bin\Debug\net9.0\Baguette.Application.pdb
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\bin\Debug\net9.0\Baguette.Domain.pdb
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\bin\Debug\net9.0\Baguette.Shared.pdb
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\obj\Debug\net9.0\Baguette.Infrastructure.csproj.AssemblyReference.cache
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\obj\Debug\net9.0\Baguette.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\obj\Debug\net9.0\Baguette.Infrastructure.AssemblyInfoInputs.cache
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\obj\Debug\net9.0\Baguette.Infrastructure.AssemblyInfo.cs
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\obj\Debug\net9.0\Baguette.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\obj\Debug\net9.0\Baguette.3413AD2D.Up2Date
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\obj\Debug\net9.0\Baguette.Infrastructure.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\obj\Debug\net9.0\refint\Baguette.Infrastructure.dll
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\obj\Debug\net9.0\Baguette.Infrastructure.pdb
+E:\Project\Baguette.Backend\Baguette.Backend\Baguette.Backend\Baguette.Infrastructure\obj\Debug\net9.0\ref\Baguette.Infrastructure.dll
