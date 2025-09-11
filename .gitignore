@@ -1,0 +1,42 @@
+# ------------ Visual Studio / .NET ------------
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.vspscc
+*.vssscc
+.vs/
+_ReSharper.Caches/
+*.dbmdl
+*.bak
+*.ldf
+*.mdf
+*.pdb
+
+# ------------ Angular / Node ------------
+node_modules/
+dist/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+
+# ------------ IDE / Editor ------------
+.vscode/
+.idea/
+*.swp
+*.sln.iml
+
+# ------------ System / OS ------------
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ------------ Environment / Secrets ------------
+.env
+*.secret.json
+
